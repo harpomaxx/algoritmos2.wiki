@@ -2,7 +2,7 @@
 
 Bienvenidos al wiki de la Materia Algoritmos y Estructuras de datos 2 de la LCC Uncuyo.
 
-1. PROGRAMA      (P3)
+1. PROGRAMA      (P1)
 2. Planificacion (P2)
 
 ## UNIDAD 0
