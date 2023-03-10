@@ -8,6 +8,7 @@ Bienvenidos al wiki de la Materia Algoritmos y Estructuras de datos 2 de la LCC 
 ## Profesores:
 * Harpo 
 * Jorch
+
 ## Horarios de Consulta
  A definir.
 
@@ -16,6 +17,7 @@ Bienvenidos al wiki de la Materia Algoritmos y Estructuras de datos 2 de la LCC 
 # UNIDAD 0
 * Presentación de la materia ([slides](https://docs.google.com/presentation/d/15ArMLquVuUL3D3T2DBuJ19aRLwNWYy1DXorLk1DNnvw/edit?usp=sharing))
 * Ejercicio de diagnóstico ([link](https://docs.google.com/document/d/1g-7whZx6Os7FS8osvxfiP_zTPmnbQmGRYKIyxy5avQQ/edit?usp=sharing))
+* [Slides](https://docs.google.com/presentation/d/1JD46P2tmwgNHm0iR9LscEmtX0HxfbkCjxtXM5MGWU1M/edit?usp=sharing) de Git del profe Marchetta ;-)
 
 # UNIDAD 1
 * [Análisis de complejidad](https://drive.google.com/open?id=1UCfwovBqg1fikr5M5gf5ACy9OtgTcqiXRVUwBrxkSWA) (slides)
