@@ -10,9 +10,16 @@ Bienvenidos al wiki de la Materia Algoritmos y Estructuras de datos 2 de la LCC 
 * Ejercicio de diagnóstico ([link](https://docs.google.com/document/d/1g-7whZx6Os7FS8osvxfiP_zTPmnbQmGRYKIyxy5avQQ/edit?usp=sharing))
 
 # UNIDAD 1
-* Análisis de complejidad (slides)
-* Complejidad en Recurrencia: Método Maestro (slides)
-* Complejidad en Recurrencia: Método Maestro - Forma Completa (video)
-* Repaso de análisis de complejidad (apunte)
+* [Análisis de complejidad](https://drive.google.com/open?id=1UCfwovBqg1fikr5M5gf5ACy9OtgTcqiXRVUwBrxkSWA) (slides)
+* [Complejidad en Recurrencia: Método Maestro (slides)](https://drive.google.com/open?id=145R8ekFUN8psA1RIMFq6jc8b1g8Vb1wSpyDOv50ugK0)
+* [Complejidad en Recurrencia: Método Maestro (video)](https://youtu.be/hbixVf4eL2Y)
+* [Repaso de análisis de complejidad (apunte)](https://docs.google.com/document/d/14hO9Msye248GtQrPfZd2I_jEXzuIobPJv_NMznxy0-o/edit?usp=sharing)
 
 # UNIDAD 2
+## Árboles AVL
+* [Árboles binarios balanceados AVL (slides)](https://docs.google.com/presentation/d/1K_fEvZ-WcZggr86H_-lxCJkBcXjRCkMvocLzzzLST1o/edit?usp=sharing)
+* [Conceptos generales sobre árboles (video)](https://youtu.be/az88lUpN1G4)
+* [Árboles binarios balanceados AVL (video)](https://youtu.be/qlHhNj1G868)
+* [Árboles binarios balanceados AVL: Implementación (video)](https://youtu.be/40dFSF7ECtk)
+* [Árboles binarios balanceados AVL: Ejemplo de rotación (video)](https://youtu.be/40dFSF7ECtk)
+* [Material de lectura recomendado (apunte)](https://drive.google.com/open?id=1f6uG9KWwOaOGMkDZ_fr9FWyZd8DmLGgD)
