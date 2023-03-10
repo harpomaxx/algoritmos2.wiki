@@ -1,4 +1,4 @@
-# ALGORITMOS Y ESTRUCTURAS DE DATOS 2
+# ALGORITMOS Y ESTRUCTURAS DE DATOS II
 
 Bienvenidos al wiki de la Materia Algoritmos y Estructuras de datos 2 de la LCC Uncuyo.
 
