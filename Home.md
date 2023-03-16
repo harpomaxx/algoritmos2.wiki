@@ -22,7 +22,7 @@ Bienvenidos al wiki de la Materia Algoritmos y Estructuras de datos 2 de la LCC 
 # UNIDAD 1
 * [Análisis de complejidad](https://drive.google.com/open?id=1UCfwovBqg1fikr5M5gf5ACy9OtgTcqiXRVUwBrxkSWA) (slides)
 * [Complejidad en Recurrencia: Método Maestro (slides)](https://drive.google.com/open?id=145R8ekFUN8psA1RIMFq6jc8b1g8Vb1wSpyDOv50ugK0)
-* [Complejidad en Recurrencia: Método Maestro (video)](https://youtu.be/hbixVf4eL2Y)
+* [Complejidad en Recurrencia: Método Maestro (video)](https://www.youtube.com/watch?v=gU8fXOInG10)
 * [Repaso de análisis de complejidad (apunte)](https://docs.google.com/document/d/14hO9Msye248GtQrPfZd2I_jEXzuIobPJv_NMznxy0-o/edit?usp=sharing)
 
 # UNIDAD 2
