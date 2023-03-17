@@ -2,8 +2,8 @@
 
 Bienvenidos al wiki de la Materia Algoritmos y Estructuras de datos 2 de la LCC Uncuyo.
 
-1. **PROGRAMA**      ( Formulario P1)
-2. **PLANIFICACION** ( Formulario P2)
+1. **PROGRAMA**      ( [Formulario P1](https://docs.google.com/document/d/1R-ylRPb3rKGdGpLlXC8tx29CwqAAepDmm-BBnhvDelw/edit?usp=sharing))
+2. **PLANIFICACION** ( [Formulari P2](https://docs.google.com/document/d/1INYvgRLDRX7uUAXPDJjTNcbMKovAsGMSJ2lBQQJ9fNM/edit?usp=sharing))
 
 ## Profesores:
 * Harpo 
