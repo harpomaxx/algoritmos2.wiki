@@ -33,3 +33,9 @@ Bienvenidos al wiki de la Materia Algoritmos y Estructuras de datos 2 de la LCC 
 * [Árboles binarios balanceados AVL: Implementación (video)](https://youtu.be/40dFSF7ECtk)
 * [Árboles binarios balanceados AVL: Ejemplo de rotación (video)](https://youtu.be/40dFSF7ECtk)
 * [Material de lectura recomendado (apunte)](https://drive.google.com/open?id=1f6uG9KWwOaOGMkDZ_fr9FWyZd8DmLGgD)
+
+###    Árboles N-Arios
+* Á[rboles N-arios (Trie): Características y operaciones elementales (video)](https://www.youtube.com/watch?v=k4ZuJarT_HQ)
+* Árboles N-arios (Trie): Detalles de implementación  (video)
+* Á[rboles N-arios (Trie): Detalles de implementación de inserción (video)](https://www.youtube.com/watch?v=YFgaUJTeSeY)
+* Á[rboles N-arios (Trie) (slides)](https://docs.google.com/presentation/d/1W76hj5FZpolRWIMa_Pkkcxh3f7zvR_XbZSu_poV0xSQ/edit?usp=sharing)
