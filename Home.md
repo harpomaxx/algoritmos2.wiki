@@ -39,3 +39,15 @@ Bienvenidos al wiki de la Materia Algoritmos y Estructuras de datos 2 de la LCC 
 * Árboles N-arios (Trie): Detalles de implementación  (video)
 * Á[rboles N-arios (Trie): Detalles de implementación de inserción (video)](https://www.youtube.com/watch?v=YFgaUJTeSeY)
 * Á[rboles N-arios (Trie) (slides)](https://docs.google.com/presentation/d/1W76hj5FZpolRWIMa_Pkkcxh3f7zvR_XbZSu_poV0xSQ/edit?usp=sharing)
+
+# UNIDAD 3
+### Hash Tables
+
+* Hash Tables: Introducción[ (slides)](https://docs.google.com/presentation/d/1rkXjrr92CnMLFvTZ69U2KD82y86n0w_t-i1PM_40zus/edit?usp=sharing) * [(video)](https://www.youtube.com/watch?v=RxC55NYRkT8&feature=youtu.be)
+* Hash Tables: Detalles de implementación ([video](https://www.youtube.com/watch?v=swBpAuH5gA4))
+* Hash Tables: Función de Hash ([slides](https://docs.google.com/presentation/d/1yP2bWGISRQmNlw78cW5c5j6OvZjKfh3o5HM8TBba0tg/edit#slide=id.g8414d4726b_0_444)) ([video](https://www.youtube.com/watch?v=nBqR6TM-QGE&t=22s))
+*Hash Tables: Función de Hash Universal ([video](https://www.youtube.com/watch?v=wcQ8JsZMBdw&t=17s))
+* Hash Tables: Función de Hash Universal: Implementación ([video](https://www.youtube.com/watch?v=hR9NarzyO-Y&feature=youtu.be))
+* Hash Tables: Direccionamiento Abierto (1) ([video](https://youtu.be/rw-SBwZzNb4))
+* Hash Tables: Direccionamiento Abierto (2) ([video](https://youtu.be/cmdN_TF0i-Y))
+
