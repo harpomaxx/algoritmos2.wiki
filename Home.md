@@ -10,7 +10,7 @@ Bienvenidos al wiki de la Materia Algoritmos y Estructuras de datos 2 de la LCC 
 * Jorch
 
 ## Horarios de Consulta
- A definir.
+Harpo: Lunes 8:30hs a 9:30hs Presencial. Confirmar asistencia 24 hs. 
 
 
 
