@@ -66,3 +66,12 @@ Harpo: Lunes 8:30hs a 9:30hs Presencial. Confirmar asistencia 24 hs.
 * Grafos: Algoritmo de Dijkstra ([slides](https://docs.google.com/presentation/d/17RmIqIXapr5MT4IAtGogUHTNDhalCNlFpQBBlJBlICc/edit?usp=sharing))
 * Grafos: Algoritmo de Dijkstra - Conceptos previos ([video](https://youtu.be/nlY-ITslQOg))
 * Grafos: Algoritmo de Dijkstra - Explicación sobre Dijkstra ([video](https://youtu.be/TuANaQb2_Gc))
+
+# Unidad 5
+## Pattern Matching
+* Pattern Matching: Introducción ([slides](https://docs.google.com/presentation/d/1m_qn7kVWjj1qvVE4Ubsm0V3r6VHGJ5L64_jTmYcMiy4/edit?usp=sharing)) ([video](https://www.youtube.com/watch?v=EetyPy2p63E))
+* Pattern Matching: Algoritmo de Rabin - Karp ([video](https://www.youtube.com/watch?v=tKJxJ8jufKg))
+* Pattern Matching: Autómatas de Estados Finitos ([video](https://www.youtube.com/watch?v=rmuVGXc5j1E))
+* Pattern Matching: Knuth-Morris-Pratt ([video](https://www.youtube.com/watch?v=F_B_h3Ditno))
+* Pattern Matching: Rabin-Karp y Autómatas de estados finitos y KMP ([slides](https://docs.google.com/presentation/d/1wYkbV6dMyt4lGdgRrBta-8NcnmtWwZEnzkVrg6W24b0/edit?usp=sharing))
+
