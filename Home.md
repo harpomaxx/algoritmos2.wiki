@@ -75,3 +75,9 @@ Harpo: Lunes 8:30hs a 9:30hs Presencial. Confirmar asistencia 24 hs.
 * Pattern Matching: Knuth-Morris-Pratt ([video](https://www.youtube.com/watch?v=F_B_h3Ditno))
 * Pattern Matching: Rabin-Karp y Autómatas de estados finitos y KMP ([slides](https://docs.google.com/presentation/d/1wYkbV6dMyt4lGdgRrBta-8NcnmtWwZEnzkVrg6W24b0/edit?usp=sharing))
 
+# Unidad 6
+## Análisis y Diseño de Algoritmos
+* Análisis y Diseño de Algoritmos: Backtracking ([slides](https://docs.google.com/presentation/d/1COGuoQ4A4-tfiCkXlDwz9I-uKvm7DDkNn6wG1VozSL8/edit?usp=sharing)) ([video](https://youtu.be/qgBN_AaH_Pk)) ([bibliografía](https://drive.google.com/file/d/1k_Je8vOtLHKXZMD3ClXdFDI2iVOi923D/view?usp=sharing))
+* Análisis y Diseño de Algoritmos: Greedy ([slides](https://docs.google.com/presentation/d/1Tdi6KanzlrayXh_Stv_mi1XuGdLzkhpROSbShwhIJe0/edit?usp=sharing)) ([video](https://www.youtube.com/watch?v=hoJBA1WIG1w))
+* Análisis y Diseño de Algoritmos: Divide y Venceras ([slides](https://docs.google.com/presentation/d/1OSUB9_UQVDi6WWC96zlAvo7ueE1iCGjOwdqStZ-ouEc/edit?usp=sharing)) ([video](https://youtu.be/h3Rbd9v9zBE))
+* Análisis y Diseño de Algoritmos: Programación Dinámica ([slides](https://docs.google.com/presentation/d/1ieouznYTho4M-REZ6PRakXVna_Kmkxra0wJbS8pv__E/edit?usp=sharing)) ([video](https://www.youtube.com/watch?v=muqt_Jh2Pok) I) ([video](https://www.youtube.com/watch?v=AIKP5VUN8To) II)
