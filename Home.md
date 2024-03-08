@@ -12,7 +12,7 @@ Bienvenidos al wiki de la Materia Algoritmos y Estructuras de datos 2 de la LCC 
 ## Horarios de Consulta
 Harpo: Lunes 8:30hs a 9:30hs Presencial. Confirmar asistencia 24 hs. 
 
-
+#### Listado de los repositorios 2024([Spreadsheet](https://docs.google.com/spreadsheets/d/1jOn8158Mn6F6FIr5QX0Tqqk1kMy9rKVJdLHZs0DIOi8/edit?usp=sharing))
 
 # UNIDAD 0
 * Presentación de la materia ([slides](https://docs.google.com/presentation/d/15ArMLquVuUL3D3T2DBuJ19aRLwNWYy1DXorLk1DNnvw/edit?usp=sharing))
