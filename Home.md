@@ -50,6 +50,7 @@ Harpo: Lunes 8:30hs a 9:30hs Presencial. Confirmar asistencia 24 hs.
 * Hash Tables: Función de Hash Universal: Implementación ([video](https://www.youtube.com/watch?v=hR9NarzyO-Y&feature=youtu.be))
 * Hash Tables: Direccionamiento Abierto (1) ([video](https://youtu.be/rw-SBwZzNb4))
 * Hash Tables: Direccionamiento Abierto (2) ([video](https://youtu.be/cmdN_TF0i-Y))
+* Hash Tables: Direccionamiento Abierto (slides)[https://docs.google.com/presentation/d/13CxOEQ9IQgIRtYiC4FzyT8dgs8U4pFFW8Gt9y7U9gPY/edit?usp=sharing]
 
 # UNIDAD 4
 ### Grafos
