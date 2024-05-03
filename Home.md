@@ -82,3 +82,8 @@ Harpo: Lunes 8:30hs a 9:30hs Presencial. Confirmar asistencia 24 hs.
 * Análisis y Diseño de Algoritmos: Greedy ([slides](https://docs.google.com/presentation/d/1Tdi6KanzlrayXh_Stv_mi1XuGdLzkhpROSbShwhIJe0/edit?usp=sharing)) ([video](https://www.youtube.com/watch?v=hoJBA1WIG1w))
 * Análisis y Diseño de Algoritmos: Divide y Venceras ([slides](https://docs.google.com/presentation/d/1OSUB9_UQVDi6WWC96zlAvo7ueE1iCGjOwdqStZ-ouEc/edit?usp=sharing)) ([video](https://youtu.be/h3Rbd9v9zBE))
 * Análisis y Diseño de Algoritmos: Programación Dinámica ([slides](https://docs.google.com/presentation/d/1ieouznYTho4M-REZ6PRakXVna_Kmkxra0wJbS8pv__E/edit?usp=sharing)) ([video](https://www.youtube.com/watch?v=muqt_Jh2Pok) I) ([video](https://www.youtube.com/watch?v=AIKP5VUN8To) II)
+
+
+## Material Extra
+Escritura y Lectura de archivos [slide](https://docs.google.com/presentation/d/1GaxQDWwKmqp_pBA8gjfewJdrCdWBJtOgRDNp6hHzKMU/edit?usp=sharing)
+Acceso avanzado de archivos [slide](https://docs.google.com/presentation/d/178B97slb12chuXl3VBUxRs-hbzDr9zA1okIBDmKiGrw/edit?usp=sharing)
