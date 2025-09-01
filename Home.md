@@ -37,10 +37,23 @@ Harpo: Lunes 8:30hs a 9:30hs Presencial. Confirmar asistencia 24 hs.
 * [Material de lectura recomendado (apunte)](https://drive.google.com/open?id=1f6uG9KWwOaOGMkDZ_fr9FWyZd8DmLGgD)
 
 ###    Árboles N-Arios
+
+
+#### Trie
 * Á[rboles N-arios (Trie): Características y operaciones elementales (video)](https://www.youtube.com/watch?v=k4ZuJarT_HQ)
 * Árboles N-arios (Trie): Detalles de implementación  (video)
 * Á[rboles N-arios (Trie): Detalles de implementación de inserción (video)](https://www.youtube.com/watch?v=YFgaUJTeSeY)
 * Á[rboles N-arios (Trie) (slides)](https://docs.google.com/presentation/d/1W76hj5FZpolRWIMa_Pkkcxh3f7zvR_XbZSu_poV0xSQ/edit?usp=sharing)
+
+#### BTree
+* Arboles N-Arios (B-Tree) [Presentation](https://drive.google.com/file/d/1El35ln5YgDc4IogiD_M1Iieh6UCcwgBR/view?usp=drive_link)
+* Arboles N-Arios (B-Tree) Videos (en Ingles)
+  - [Intro](https://www.youtube.com/watch?v=FgWbADOG44s)
+  - [Propiedades](https://www.youtube.com/watch?v=fAfuZiFDpRo)
+  - [Search](https://www.youtube.com/watch?v=jLEhJqNVauc)
+  - [Insert](https://www.youtube.com/watch?v=tT2DT9Z4H-0)
+  - [Delete](https://www.youtube.com/watch?v=pN4C8cLVc7I)
+
 
 # UNIDAD 3
 ### Hash Tables
