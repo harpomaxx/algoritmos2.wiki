@@ -20,6 +20,7 @@ Harpo: Lunes 9:30hs a 10:30hs Presencial. Confirmar asistencia 24 hs antes
 * Presentación de la materia ([slides](https://docs.google.com/presentation/d/15ArMLquVuUL3D3T2DBuJ19aRLwNWYy1DXorLk1DNnvw/edit?usp=sharing))
 * Ejercicio de diagnóstico ([link](https://docs.google.com/document/d/1g-7whZx6Os7FS8osvxfiP_zTPmnbQmGRYKIyxy5avQQ/edit?usp=sharing))
 * [Slides](https://docs.google.com/presentation/d/1JD46P2tmwgNHm0iR9LscEmtX0HxfbkCjxtXM5MGWU1M/edit?usp=sharing) de Git del profe Marchetta ;-)
+* Ejercicio inicial ([slides](https://docs.google.com/presentation/d/1F0tueVot3VImu3T8JbDvCuMQcg4wiJvn57Y7cwDl8tM/edit?usp=sharing))
 
 # UNIDAD 1
 * [Análisis de complejidad](https://drive.google.com/open?id=1UCfwovBqg1fikr5M5gf5ACy9OtgTcqiXRVUwBrxkSWA) (slides)
