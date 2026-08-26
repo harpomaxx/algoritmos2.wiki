@@ -47,6 +47,7 @@ Harpo: Lunes 9:30hs a 10:30hs Presencial. Confirmar asistencia 24 hs antes
 * Á[rboles N-arios (Trie) (slides)](https://docs.google.com/presentation/d/1W76hj5FZpolRWIMa_Pkkcxh3f7zvR_XbZSu_poV0xSQ/edit?usp=sharing)
 
 #### BTree
+* [Árboles N-Arios (B-Tree): presentación 2026 (slides)](https://docs.google.com/presentation/d/17LkgKdhWnIZjYCaLgggefc3lJqBANdJ6SWSZRWmVpYY/edit?usp=sharing)
 * Arboles N-Arios (B-Tree) [Presentation](https://drive.google.com/file/d/1El35ln5YgDc4IogiD_M1Iieh6UCcwgBR/view?usp=drive_link)
 * Arboles N-Arios (B-Tree) Videos (en Ingles)
   - [Intro](https://www.youtube.com/watch?v=FgWbADOG44s)
