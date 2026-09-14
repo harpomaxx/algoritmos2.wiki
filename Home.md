@@ -72,6 +72,7 @@ Harpo: Lunes 9:30hs a 10:30hs Presencial. Confirmar asistencia 24 hs antes
 # UNIDAD 4
 ### Grafos
 
+* [Práctica de Grafos](https://docs.google.com/document/d/1uOaxWaphL5ImUYLQyctHCedU175QQv2pfOihgeyGLdk/edit?usp=sharing)
 * Grafos: Introducción ([slides](https://docs.google.com/presentation/d/1H-TUl2DXt4GDF-YYfoV__VML7D8KdkX240Yd6YK52ok/edit?usp=sharing)) ([video](https://youtu.be/DrSHFjDLNHs))
 * Grafos: Grafos Dirigidos ([slides](https://docs.google.com/presentation/d/1jlOdvqQ72-3fB2ULCu3seBo2SgzeIr1B1a34jhKRTu4/edit?usp=sharing)) ([video](https://youtu.be/PPSNhL1pY-s))
 * Grafos: BFS y DFS ([slides](https://docs.google.com/presentation/d/1iqXNPkj_0dZeTuuFTOB_FpCmpzdZCvHtljv8v5yrI0g/edit?usp=sharing))
