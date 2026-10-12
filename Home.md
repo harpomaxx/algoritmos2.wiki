@@ -16,6 +16,13 @@ Harpo: Lunes 9:30hs a 10:30hs Presencial. Confirmar asistencia 24 hs antes
 
 #### Listado de los repositorios 2026 ([Spreadsheet](https://docs.google.com/spreadsheets/d/1izehG9gt7MDioucW4gOQzmUMB-TjTsx1udUinW38fk0/edit?usp=sharing))
 
+# PROYECTO FINAL
+
+* [Consigna: Sistema de Wave Picking](https://github.com/harpomaxx/algoritmos2/blob/main/projecto-final/proyecto-semestral-algoritmos-ii.pdf)
+* [Escenarios de ejemplo](https://github.com/harpomaxx/algoritmos2/tree/main/projecto-final/escenarios)
+  * [Escenario básico](https://github.com/harpomaxx/algoritmos2/blob/main/projecto-final/escenarios/escenario_basico.json)
+  * [Escenario grande](https://github.com/harpomaxx/algoritmos2/blob/main/projecto-final/escenarios/escenario_grande.json)
+
 # UNIDAD 0
 * Presentación de la materia ([slides](https://docs.google.com/presentation/d/15ArMLquVuUL3D3T2DBuJ19aRLwNWYy1DXorLk1DNnvw/edit?usp=sharing))
 * Ejercicio de diagnóstico ([link](https://docs.google.com/document/d/1g-7whZx6Os7FS8osvxfiP_zTPmnbQmGRYKIyxy5avQQ/edit?usp=sharing))
